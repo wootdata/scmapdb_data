@@ -262,6 +262,7 @@ choose-campaign
 chopper-ride
 christmas
 chubby-mess
+citadel-swat
 city
 city-invasion
 city-of-the-dead
