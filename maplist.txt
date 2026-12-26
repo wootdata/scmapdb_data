@@ -287,7 +287,6 @@ club-2000
 club-kill
 cocyx-box
 coldburn
-coliak-base-factory
 colonyx
 colour-skills
 colt-s-house
